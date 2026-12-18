@@ -1,17 +1,3 @@
-/* =====================================================
-   MAXX ROYAL — ДАННЫЕ МЕНЮ
-
-   Имена изображений:
-   - первые буквы всех слов названия (предлоги/союзы считаются);
-   - для вариантов — цены подряд;
-   - формат: imageswebp/<initials><price(s)>.webp
-
-   Объёмы указаны в литрах: 400 мл → 0.4, 1000 мл → 1.
-   Вес, если появится, указывать в кг: 300 г → 0.3.
-
-   id идут строго последовательно 1–157 по порядку в массиве.
-   ===================================================== */
-
 const CATEGORIES = [
   { id: 'burgers',    name: 'БУРГЕРЫ СЭНДВИЧИ',              emoji: '🍔' },
   { id: 'rolls',      name: 'РОЛЛЫ',                          emoji: '🍣' },
@@ -37,8 +23,8 @@ const PRODUCTS = [
     { name: 'Куриный', price: 420 }
   ], emoji: '🍔', grad: 1 },
   { id: 2, cat: 'burgers', name: 'МАКС РОЯЛЬ', desc: '', image: 'imageswebp/mr300300.webp', variants: [
-    { name: 'Говяжий', price: 300 },
-    { name: 'Куриный', price: 300 }
+    { name: 'Говяжий', price: 320 },
+    { name: 'Куриный', price: 320 }
   ], emoji: '🍔', grad: 2 },
   { id: 3, cat: 'burgers', name: 'ДУБАЙ БУРГЕР', desc: '', price: 320, image: 'imageswebp/db320.webp', emoji: '🍔', grad: 3 },
   { id: 4, cat: 'burgers', name: 'КИНГ БЛЭК РОЯЛЬ', desc: '', image: 'imageswebp/kbr420420.webp', variants: [
@@ -46,16 +32,16 @@ const PRODUCTS = [
     { name: 'Куриный', price: 420 }
   ], emoji: '🍔', grad: 4 },
   { id: 5, cat: 'burgers', name: 'БЛЭК РОЯЛЬ', desc: '', image: 'imageswebp/br300300.webp', variants: [
-    { name: 'Говяжий', price: 300 },
-    { name: 'Куриный', price: 300 }
+    { name: 'Говяжий', price: 320 },
+    { name: 'Куриный', price: 320 }
   ], emoji: '🍔', grad: 5 },
   { id: 6, cat: 'burgers', name: 'КИНГ БУРГЕР', desc: '', image: 'imageswebp/kb300300.webp', variants: [
     { name: 'Говяжий', price: 300 },
     { name: 'Куриный', price: 300 }
   ], emoji: '🍔', grad: 6 },
   { id: 7, cat: 'burgers', name: 'ЧИЗБУРГЕР', desc: '', image: 'imageswebp/ch170170.webp', variants: [
-    { name: 'Говяжий', price: 170 },
-    { name: 'Куриный', price: 170 }
+    { name: 'Говяжий', price: 180 },
+    { name: 'Куриный', price: 180 }
   ], emoji: '🍔', grad: 7 },
   { id: 8, cat: 'burgers', name: 'КИНГ ДОГ', desc: '', price: 180, image: 'imageswebp/kd180.webp', emoji: '🌭', grad: 8 },
   { id: 9, cat: 'burgers', name: 'ХОТ ДОГ', desc: '', price: 160, image: 'imageswebp/hd160.webp', emoji: '🌭', grad: 1 },
@@ -144,8 +130,8 @@ const PRODUCTS = [
     { name: 'Большой острый', price: 250 }
   ], emoji: '🌯', grad: 5 },
   { id: 54, cat: 'shawarma', name: 'ГИРО В ЛАВАШЕ', desc: '', image: 'imageswebp/gvl260260.webp', variants: [
-    { name: 'Обычный', price: 260 },
-    { name: 'Острый', price: 260 }
+    { name: 'Обычный', price: 280 },
+    { name: 'Острый', price: 280 }
   ], emoji: '🌯', grad: 6 },
   { id: 55, cat: 'shawarma', name: 'ШАУРМА', desc: '', image: 'imageswebp/sh200200250250300300.webp', variants: [
     { name: 'Маленькая', price: 200 },
@@ -204,11 +190,11 @@ const PRODUCTS = [
     { name: 'Без соуса', price: 280 }
   ], emoji: '🍗', grad: 2 },
   { id: 86, cat: 'streetfood', name: 'СТРИПСЫ В ТАРЕЛКЕ', desc: '', image: 'imageswebp/svt360360.webp', variants: [
-    { name: 'Без соуса', price: 360 },
-    { name: 'С соусом', price: 360 }
+    { name: 'Без соуса', price: 480 },
+    { name: 'С соусом', price: 480 }
   ], emoji: '🍗', grad: 3 },
-  { id: 87, cat: 'streetfood', name: 'ФРИ НА ТАРЕЛКЕ', desc: '', price: 200, image: 'imageswebp/fnt200.webp', emoji: '🍟', grad: 4 },
-  { id: 88, cat: 'streetfood', name: 'ДЕРЕВЕНСКАЯ НА ТАРЕЛКЕ', desc: '', price: 200, image: 'imageswebp/dnt200.webp', emoji: '🍟', grad: 5 },
+  { id: 87, cat: 'streetfood', name: 'ФРИ НА ТАРЕЛКЕ', desc: '', price: 240, image: 'imageswebp/fnt200.webp', emoji: '🍟', grad: 4 },
+  { id: 88, cat: 'streetfood', name: 'ДЕРЕВЕНСКАЯ НА ТАРЕЛКЕ', desc: '', price: 240, image: 'imageswebp/dnt200.webp', emoji: '🍟', grad: 5 },
   { id: 89, cat: 'streetfood', name: 'СЫРНЫЕ ПАЛОЧКИ В ТАРЕЛКЕ', desc: '', image: 'imageswebp/spvt300300.webp', variants: [
     { name: 'С соусом', price: 300 },
     { name: 'Без соуса', price: 300 }
@@ -217,11 +203,11 @@ const PRODUCTS = [
     { name: 'С соусом', price: 300 },
     { name: 'Без соуса', price: 300 }
   ], emoji: '🍗', grad: 7 },
-  { id: 91, cat: 'streetfood', name: 'ФРИ В СТАКАНЕ', desc: '', price: 120, image: 'imageswebp/fvs120.webp', emoji: '🍟', grad: 8 },
-  { id: 92, cat: 'streetfood', name: 'ДЕРЕВЕНСКАЯ КАРТОШКА В СТАКАНЕ', desc: '', price: 120, image: 'imageswebp/dkvs120.webp', emoji: '🍟', grad: 1 },
+  { id: 91, cat: 'streetfood', name: 'ФРИ В СТАКАНЕ', desc: '', price: 140, image: 'imageswebp/fvs120.webp', emoji: '🍟', grad: 8 },
+  { id: 92, cat: 'streetfood', name: 'ДЕРЕВЕНСКАЯ КАРТОШКА В СТАКАНЕ', desc: '', price: 140, image: 'imageswebp/dkvs120.webp', emoji: '🍟', grad: 1 },
   { id: 93, cat: 'streetfood', name: 'НАГГЕТСЫ В СТАКАНЕ', desc: '', price: 180, image: 'imageswebp/nvs180.webp', emoji: '🍗', grad: 2 },
   { id: 94, cat: 'streetfood', name: 'КРЫЛЫШКИ В ПАНИРОВКЕ В СТАКАНЕ', desc: '', price: 200, image: 'imageswebp/kvpvs200.webp', emoji: '🍗', grad: 3 },
-  { id: 95, cat: 'streetfood', name: 'СТРИПСЫ В СТАКАНЕ', desc: '', price: 260, image: 'imageswebp/svs260.webp', emoji: '🍗', grad: 4 },
+  { id: 95, cat: 'streetfood', name: 'СТРИПСЫ В СТАКАНЕ', desc: '', price: 280, image: 'imageswebp/svs260.webp', emoji: '🍗', grad: 4 },
   { id: 96, cat: 'streetfood', name: 'СЫРНЫЕ ПАЛОЧКИ', desc: '', image: 'imageswebp/sp200300.webp', variants: [
     { name: 'Стакан', price: 200 },
     { name: 'Контейнер', price: 300 }
