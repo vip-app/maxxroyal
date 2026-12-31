@@ -6,7 +6,7 @@
    - картинки                           → cache-first + LRU 500
    ===================================================== */
 
-const APP_VERSION   = 'v3.0.1';
+const APP_VERSION   = 'v3.1.0';
 const SHELL_CACHE   = 'maxx-shell-' + APP_VERSION;
 const IMAGE_CACHE   = 'maxx-img-'   + APP_VERSION;
 const IMAGE_LIMIT   = 500;
@@ -18,6 +18,7 @@ const APP_SHELL = [
   './style.css',
   './app.js',
   './products.js',
+  './exit-modal.js',
   './manifest.json',
   './js/vue.min.js',
   './icons/icon-192.png',
